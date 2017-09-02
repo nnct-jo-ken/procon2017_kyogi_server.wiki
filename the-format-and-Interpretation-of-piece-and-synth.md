@@ -1,13 +1,15 @@
-only officially decided things are written here(this sentence is)
+concerned to piece, officially decided things is written here. (but this sentence is not officially decided)
+
 #### discuss
-in issue(link)
+in issue
+1. (link1)
 
 #### what is this format
 the format and Interpretation of piece and synth.
 this format using JSON is used only communicate with other functions(=programs)
 
 ### JSON
-```
+```jacvascript
 // some one write here... (lol
 ```
 
