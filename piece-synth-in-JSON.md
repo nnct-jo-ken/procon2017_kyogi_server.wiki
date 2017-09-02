@@ -10,8 +10,47 @@ the format and Interpretation of piece and synth.
 this format using JSON is used only when communicate with other functions(=programs)
 
 ### JSON
-```jacvascript
-// some one write here... (lol
+```javascript
+[
+	{
+	"synthesis": {
+		"source": {
+			"dir": null,
+			"num": nul
+			"sy_id": null
+		},
+		"target": {
+			"dir": null,
+			"num": null,
+			"sy_id": null
+		}
+	},
+	"points": [],
+	"sy_id": null
+	},
+	{
+	"synthesis": {
+		"source": {
+			"dir": null,
+                	"num": null,
+                	"sy_id": null
+            	},
+            	"target": {
+             	"dir": null,
+                	"num": null,
+                	"sy_id": null
+            	}
+      	},
+     	"points": []
+     	"sy_id": null
+    	},
+    	{
+    	"synthesis": {
+    		…
+    	}
+    	},
+    	…
+]
 ```
 
 ### image and interpretation
