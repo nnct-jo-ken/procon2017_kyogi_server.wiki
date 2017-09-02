@@ -1,3 +1,4 @@
+# the format and Interpretation of piece and synth
 concerned to piece, officially decided things is written here. (but this sentence is not officially decided)
 
 #### discuss
@@ -6,7 +7,7 @@ in issue
 
 #### what is this format
 the format and Interpretation of piece and synth.
-this format using JSON is used only communicate with other functions(=programs)
+this format using JSON is used only when communicate with other functions(=programs)
 
 ### JSON
 ```jacvascript
@@ -14,3 +15,4 @@ this format using JSON is used only communicate with other functions(=programs)
 ```
 
 ### image and interpretation
+image is here 
