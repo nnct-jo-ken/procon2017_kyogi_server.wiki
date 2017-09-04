@@ -12,44 +12,38 @@ this format using JSON is used only when communicate with other functions(=progr
 ### JSON
 ```javascript
 [
-	{
-	"synthesis": {
-		"source": {
-			"dir": null,
-			"num": nul
-			"sy_id": null
-		},
-		"target": {
-			"dir": null,
-			"num": null,
-			"sy_id": null
-		}
-	},
-	"points": [],
-	"sy_id": null
-	},
-	{
-	"synthesis": {
-		"source": {
-			"dir": null,
-                	"num": null,
-                	"sy_id": null
-            	},
-            	"target": {
-             	"dir": null,
-                	"num": null,
-                	"sy_id": null
-            	}
-      	},
-     	"points": []
-     	"sy_id": null
-    	},
-    	{
-    	"synthesis": {
-    		…
-    	}
-    	},
+  {
+    "points": [
+      {
+        "x": 1,
+        "y": 2
+      },
+      {
+        "x": 2,
+        "y": 3
+      },
+      {
+        "x": 3,
+        "y": 4
+      }
+    ],
+    "sy_id": 0,
+    "synthesis": {
+      "source": {
+        "dir": null,
+        "num": null,
+        "sy_id": null
+      },
+      "target": {
+        "dir": null,
+        "num": null,
+        "sy_id": null
+      }
+    },
+    "points": [
     	…
+    ],…
+  }
 ]
 ```
 
