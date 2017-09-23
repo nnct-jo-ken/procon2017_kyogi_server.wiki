@@ -14,35 +14,23 @@ this format using JSON is used only when communicate with other functions(=progr
 [
   {
     "points": [
-      {
-        "x": 1,
-        "y": 2
-      },
-      {
-        "x": 2,
-        "y": 3
-      },
-      {
-        "x": 3,
-        "y": 4
-      }
+      {"x": 1, "y": 2},
+      {"x": 2, "y": 3},
+      {"x": 3, "y": 4}
     ],
     "sy_id": 0,
     "synthesis": {
       "source": {
-        "dir": null,
-        "num": null,
-        "sy_id": null
+        "dir": "+",
+        "num": 5,
+        "sy_id": 2
       },
       "target": {
-        "dir": null,
-        "num": null,
-        "sy_id": null
+        "dir": "-",
+        "num": 0,
+        "sy_id": 1
       }
-    },
-    "points": [
-    	…
-    ],…
+    }
   }
 ]
 ```
